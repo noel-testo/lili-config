@@ -1,9 +1,9 @@
 {
-  "config_version": 1,
+  "config_version": 2,
   "volume_boost": 2.0,
   "volume": null,
   "eye_rotation": null,
-  "eye_style": null,
+  "eye_style": "leopard",
   "extra_rules": [],
   "ota_version": "20",
   "ota_url": ""
