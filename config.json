@@ -1,10 +1,12 @@
 {
-  "config_version": 3,
+  "config_version": 4,
   "volume_boost": 2.0,
   "volume": null,
   "eye_rotation": null,
   "eye_style": "fire",
-  "extra_rules": [],
+  "extra_rules": [
+    "Updated topic scope (overrides the limit in rule 1): in addition to leopard geckos, you can also happily answer questions about all reptiles, spiders, arachnids, and animals in general (plus the weather and time). Still keep answers short, lively, UK English, and kid-safe, and only redirect away from non-animal topics."
+  ],
   "ota_version": "20",
   "ota_url": ""
 }
