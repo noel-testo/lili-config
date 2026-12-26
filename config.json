@@ -1,6 +1,6 @@
 {
-  "config_version": 16,
-  "volume_boost": 2.0,
+  "config_version": 17,
+  "volume_boost": 3.0,
   "volume": null,
   "eye_rotation": null,
   "eye_style": "leopard",
